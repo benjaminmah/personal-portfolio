@@ -9,6 +9,10 @@
       "caption": "brooklyn bridge"
     },
     {
+      "src": "/media/photos/guitar.jpg",
+      "caption": "me at the music store"
+    },
+    {
       "src": "/media/photos/w2e.jpg",
       "caption": "wave to earth"
     },
@@ -18,7 +22,7 @@
     },
     {
       "src": "/media/photos/bingsu.jpg",
-      "caption": "bingsu my beloved"
+      "caption": "me n bingsu"
     }
   ]
 }
